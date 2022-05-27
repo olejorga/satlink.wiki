@@ -16,6 +16,7 @@ If you are just looking for a quick start guide, take a look at the [README](htt
   * [Redirects](Redirects)
   * [Cookies](Cookies)
   * [Templates](Templates)
+  * [Errors](Errors)
 
 Get started with:
 [Endpoints [&#8618;]](Endpoints)
