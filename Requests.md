@@ -61,4 +61,4 @@ def read_users(req):
 A request to `/users?id=1` will imply that `id = 1`.
 
 Up next:
-[Endpoints [&#8618;]](Endpoints)
+[Parsers [&#8618;]](Parsers)
