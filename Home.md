@@ -14,5 +14,5 @@ If you are just looking for a quick start guide, take a look at the [README](htt
   * [Cookies](https://github.com/olejorga/pipeline/wiki/Cookies)
   * [Templates](https://github.com/olejorga/pipeline/wiki/Templates)
 
-Get started:
+Get started with:
 [Endpoints [&#8618;]](https://github.com/olejorga/pipeline/wiki/Endpoints)
