@@ -7,12 +7,12 @@ If you are just looking for a quick start guide, take a look at the [README](htt
 
 ## Overview
 
-* [**Welcome**](https://github.com/olejorga/pipeline/wiki)
-  * [Endpoints](https://github.com/olejorga/pipeline/wiki/Endpoints)
-  * [Responses](https://github.com/olejorga/pipeline/wiki/Responses)
-  * [Requests](https://github.com/olejorga/pipeline/wiki/Requests)
-  * [Cookies](https://github.com/olejorga/pipeline/wiki/Cookies)
-  * [Templates](https://github.com/olejorga/pipeline/wiki/Templates)
+* [**Welcome**](Home)
+  * [Endpoints](Endpoints)
+  * [Responses](Responses)
+  * [Requests](Requests)
+  * [Cookies](Cookies)
+  * [Templates](Templates)
 
 Get started with:
-[Endpoints [&#8618;]](https://github.com/olejorga/pipeline/wiki/Endpoints)
+[Endpoints [&#8618;]](Endpoints)
