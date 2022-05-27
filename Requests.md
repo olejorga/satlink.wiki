@@ -22,4 +22,30 @@ The request class is a core component in the framework, and is therefor not supp
 
 ## Params
 
+dddd
+
+```python
+@app.get('/users/(id)')
+def read_users(req):
+    id = req.params['id']
+    ...
+```
+
+Pipeline also supports using multiple parameters.
+
+```python
+@app.get('/users/(id)/age/(age)')
+def read_users(req):
+    id = req.params['id']
+    age = req.params['age']
+    ...
+```
+
 ## Query
+
+```python
+@app.get('/users')
+def read_users(req):
+    id = req.query['id']
+    ...
+```
