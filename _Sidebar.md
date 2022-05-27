@@ -6,3 +6,4 @@
   * [Redirects](Redirects)
   * [Cookies](Cookies)
   * [Templates](Templates)
+  * [Errors](Errors)
