@@ -18,32 +18,67 @@ def index_view(req):
 ```
 
 #### Constructor arguments
+
 Same as properties.
 
 #### Properties
-* `body` (string) - Response body content
-* `status` (int) - HTTP status code - visit [mdn](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status) for more info
-* `content_type` (string) - Response body content type - visit [mdn](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Type) for more info
-* `charset` (string) - Response body content character encoding - visit [mdn](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Type) for more info
+
+* `body` (string) - Response body content.
+* `status` (int) - HTTP status code - visit [mdn](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status) for more info.
+* `content_type` (string) - Response body content type - visit [mdn](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Type) for more info.
+* `charset` (string) - Response body content character encoding - visit [mdn](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Type) for more info,
 
 #### Methods
+
 The base class includes methods for creating redirects, setting cookies and removing cookies. These are covered in separate topics. See the pages on [redirects](Redirects) and [cookies](Cookies) for more information on how to use these methods.
 
 ### JSON
 
 ```python
-@app.get('/hello')
-def greeting(req):
-    return JSONResponse({'message': 'Hello!'})
+@app.get('/')
+def index_view(req):
+    return JSONResponse(
+        data = {'message': 'Hello World!'}
+        status = 200
+    )
 ```
+
+#### Constructor arguments
+
+* `data` (dict or list) - The data to be serialized as JSON.
+* `status` (int) - HTTP status code - visit [mdn](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status) for more info.
+
+#### Properties
+
+Same as base class.
+
+#### Methods
+
+Same as base class.
 
 ### HTML
 
 ```python
-@app.get('/hello')
-def greeting(req):
-    return HTMLResponse('<h1>Hello!</h1>')
+@app.get('/')
+def index_view(req):
+    return HTMLResponse(
+        html = '<h1>Hello World!</h1>'
+        status = 200
+    )
 ```
+
+#### Constructor arguments
+
+* `html` (string) - The data to be serialized as HTML.
+* `status` (int) - HTTP status code - visit [mdn](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status) for more info.
+
+#### Properties
+
+Same as base class.
+
+#### Methods
+
+Same as base class.
 
 ### Template
 This is a special response. For more information, see the topic on [templating](Templates).
