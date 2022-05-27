@@ -11,7 +11,7 @@
 
 # Pipeline
 
-Let me introduce Pipeline. Pipeline is a light web framework, that aims to be _**easy to get started with**_, _**easy to build in**_ and _**easy to grow in**_, by focusing on core design principles, such as _"Low Barrier to Entry"_ and _"Self-documenting code"_. This framework is part of a project in Frameworks at HiØ, written with love in Python <3
+> Let me introduce Pipeline. Pipeline is a light web framework, that aims to be _**easy to get started with**_, _**easy to build in**_ and _**easy to grow in**_, by focusing on core design principles, such as _"Low Barrier to Entry"_ and _"Self-documenting code"_. This framework is part of a project in Frameworks at HiØ, written with love in Python <3
 
 ## Getting started
 
@@ -28,3 +28,38 @@ Since Pipline is not yet published on any python package index, such as pip, you
 [**Download now**](https://github.com/olejorga/pipeline/archive/refs/heads/main.zip)
 
 Inside the downloaded zip file, there is a folder named "pipeline". This is the framework itself. In your project you will have to import the framework from this folder. Below you'll find a short tutorial on how set up a basic project.
+
+### Your first project
+
+1. Start by creating a direcotry for your project and entering it.
+   ```console
+   mkdir project
+   cd project
+   ```
+2. Inside, let's create a new directory called `lib` **and paste the pipline folder inside here**.
+   ```console
+   mkdir lib
+   ```
+3. Let's also create a file called `app.py` in the root of our project.
+   ```console
+   touch app.py
+   ```
+   Now you should have a project structure like this:
+   ```
+   project
+   |_ lib
+   |  |_ pipeline
+   |_ app.py
+   ```
+4. Now, populate the app.py file with the following code:
+   ```python
+   x = 1
+   ```
+5. Lastly, let's start our web application.
+   ```console
+   python3 app.py
+   ```
+
+### Disclaimer
+
+_If this project did use a package manager like pip. Installation would be as easy as typing `pip install pipeline`, which means you could skip step 2 of the tutorial, and import the framework by just typing `import pipeline`._
