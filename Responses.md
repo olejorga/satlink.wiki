@@ -1,19 +1,33 @@
 # Responses
 
-> All controllers must return a reponse. Pipeline incorporates a series of essential responses for returning different datatypes. In Pipeline all responses are derived from a single response class. This class can be inherited from, in order to create new types of responses.
+> All controllers must return a reponse. Pipeline incorporates a series of essential responses for returning different datatypes. In Pipeline all responses are derived from a base response class. This class can be inherited from, in order to create new types of responses.
 
 ## Included response classes
 
-### Base
+### Base class
 
 ```python
-@app.get('/users')
-def read_users(req):
-    return Response('Here are the users!')
+@app.get('/')
+def index_view(req):
+    return Response(
+        body = 'Hello World!'
+        status = 200
+        content_type = 'text/plain'
+        charset = 'utf-8'
+    )
 ```
 
+#### Constructor arguments
+Same as properties.
+
 #### Properties
-* sssss
+* `body` (string) - Response body content
+* `status` (int) - HTTP status code - visit [mdn](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status) for more info
+* `content_type` (string) - Response body content type - visit [mdn](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Type) for more info
+* `charset` (string) - Response body content character encoding - visit [mdn](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Type) for more info
+
+#### Methods
+The base class includes methods for creating redirects, setting cookies and removing cookies. These are covered in separate topics. See the pages on [redirects](Redirects) and [cookies](Cookies) for more information on how to use these methods.
 
 ### JSON
 
