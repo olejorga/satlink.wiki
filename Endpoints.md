@@ -28,7 +28,7 @@ You can have multiple endpoints with the same address, as long as they are reque
 
 ## Controllers
 
-The controller is a function that encapsulates all the logic in the endpoint. It is dependend on a endpoint decorator and is therefor always adjacent to the endpoint definition. The controller takes exactly **1** argument, a [request object](https://github.com/olejorga/pipeline/wiki/Requests), and always returns a [response object](https://github.com/olejorga/pipeline/wiki/Responses).
+The controller is a function that encapsulates all the logic in the endpoint. It is dependend on a endpoint decorator and is therefor always adjacent to the endpoint definition. The controller takes exactly **1** argument, a [request object](Requests), and always returns a [response object](Responses).
 
 ```python
 @app.get('/users')
@@ -45,7 +45,7 @@ def read_users(req):
 app.get('/users')(read_users)
 ```
 
-The framework contains an array of essential types of responses. To learn more about these, visit the topic on [responses](https://github.com/olejorga/pipeline/wiki/Responses).
+The framework contains an array of essential types of responses. To learn more about these, visit the topic on [responses](Responses).
 
 Up next:
-[Responses [&#8618;]](https://github.com/olejorga/pipeline/wiki/Responses)
+[Responses [&#8618;]](Responses)
