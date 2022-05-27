@@ -12,6 +12,8 @@ If you are just looking for a quick start guide, take a look at the [README](htt
   * [Endpoints](Endpoints)
   * [Responses](Responses)
   * [Requests](Requests)
+  * [Parsers](Parsers)
+  * [Redirects](Redirects)
   * [Cookies](Cookies)
   * [Templates](Templates)
 
