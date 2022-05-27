@@ -19,7 +19,7 @@
 
 * There are almost none! 
 * Pipeline uses only bits from the Python Standard Library. 
-* All you need is Python 3.8 or greater.
+* All you need is Python 3.7 or greater.
 
 ### Installation
 
