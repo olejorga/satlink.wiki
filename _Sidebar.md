@@ -1,4 +1,4 @@
-* [**Welcome**](/)
+* [**Welcome**](Home)
   * [Endpoints](Endpoints)
   * [Responses](Responses)
   * [Requests](Requests)
