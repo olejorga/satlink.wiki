@@ -9,20 +9,24 @@ The request class is a core component in the framework, and is therefor not supp
 ### Properties
 * `body` (string)
   * The body of the incoming request.
+  * Defaults to empty string if no body was sent.
 * `method` (string)
   * The HTTP method used.
 * `params` (dict)
   * Dictonary based on url parameters.
+  * Defaults to empty dictionary if no params were defined.
 * `path` (string)
   * Requested route, relative to domain (endpoint).
 * `query` (dict)
   * Dictonary based on query parameters.
+  * Defaults to empty dictionary if no query was specified.
 * `cookies` (dict)
-  * Client side cookies.
+  * Client-side cookies.
+  * Defaults to empty dictionary if no client-side cookies are set.
 
 ## Params
 
-dddd
+Parameters are derived from the url and can be defined when specifying endpoints. For instance, the example below shows have you can create a parameter called id, and get its value via the request object.
 
 ```python
 @app.get('/users/(id)')
@@ -31,7 +35,9 @@ def read_users(req):
     ...
 ```
 
-Pipeline also supports using multiple parameters.
+A request to `/users/1` will imply that `id = 1`.
+
+Pipeline also supports using multiple parameters:
 
 ```python
 @app.get('/users/(id)/age/(age)')
@@ -43,9 +49,16 @@ def read_users(req):
 
 ## Query
 
+The query is derived from the query parameters in the url. If the end user specified any query parameters, then they will show up in this dictionary.
+
 ```python
 @app.get('/users')
 def read_users(req):
     id = req.query['id']
     ...
 ```
+
+A request to `/users?id=1` will imply that `id = 1`.
+
+Up next:
+[Endpoints [&#8618;]](Endpoints)
