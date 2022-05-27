@@ -23,13 +23,17 @@ Same as properties.
 
 #### Properties
 
-* `body` (string) - Response body content.
+* `body` (string)
+  * Response body content.
   * Defaults to empty string.
-* `status` (int) - HTTP status code - visit [mdn](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status) for more info.
+* `status` (int)
+  * HTTP status code - visit [mdn](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status) for more info.
   * Defaults to 200.
-* `content_type` (string) - Response body content type - visit [mdn](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Type) for more info.
+* `content_type` (string)
+  * Response body content type - visit [mdn](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Type) for more info.
   * Defaults to text/plain.
-* `charset` (string) - Response body content character encoding - visit [mdn](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Type) for more info.
+* `charset` (string)
+  * Response body content character encoding - visit [mdn](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Type) for more info.
   * Defaults to utf-8.
 
 #### Methods
@@ -49,9 +53,11 @@ def index_view(req):
 
 #### Constructor arguments
 
-* `data` (dict or list) - The data to be serialized as JSON.
+* `data` (dict or list)
+  * The data to be serialized as JSON.
   * Defaults to empty dictionary.
-* `status` (int) - HTTP status code - visit [mdn](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status) for more info.
+* `status` (int)
+  * HTTP status code - visit [mdn](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status) for more info.
   * Defaults to 200.
 
 #### Properties
@@ -75,9 +81,11 @@ def index_view(req):
 
 #### Constructor arguments
 
-* `html` (string) - The data to be serialized as HTML.
+* `html` (string)
+  * The data to be serialized as HTML.
   * Defaults to empty string.
-* `status` (int) - HTTP status code - visit [mdn](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status) for more info.
+* `status` (int)
+  * HTTP status code - visit [mdn](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status) for more info.
   * Defaults to 200.
 
 #### Properties
