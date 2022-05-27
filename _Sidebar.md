@@ -1,4 +1,4 @@
-* [**Welcome**](https://github.com/olejorga/pipeline/wiki)
+* [**Welcome**]()
   * [Endpoints](https://github.com/olejorga/pipeline/wiki/Endpoints)
   * [Responses](https://github.com/olejorga/pipeline/wiki/Responses)
   * [Requests](https://github.com/olejorga/pipeline/wiki/Requests)
