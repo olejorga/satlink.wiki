@@ -2,5 +2,7 @@
   * [Endpoints](Endpoints)
   * [Responses](Responses)
   * [Requests](Requests)
+  * [Parsers](Parsers)
+  * [Redirects](Redirects)
   * [Cookies](Cookies)
   * [Templates](Templates)
