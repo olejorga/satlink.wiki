@@ -4,6 +4,22 @@
 
 ## The request class
 
+The request class is a core component in the framework, and is therefor not supposed to be instantiated by the user. However, a user may access the public properties that the class exposes through controller functions.
+
+### Properties
+* `body` (string)
+  * The body of the incoming request.
+* `method` (string)
+  * The HTTP method used.
+* `params` (dict)
+  * Dictonary based on url parameters.
+* `path` (string)
+  * Requested route, relative to domain (endpoint).
+* `query` (dict)
+  * Dictonary based on query parameters.
+* `cookies` (dict)
+  * Client side cookies.
+
 ## Params
 
 ## Query
