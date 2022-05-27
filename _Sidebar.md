@@ -1,4 +1,4 @@
-* [**Getting started**](https://github.com/olejorga/pipeline/wiki)
+* [**Getting started**](https://github.com/olejorga/pipeline/wiki#getting-started)
   * [Endpoints](https://github.com/olejorga/pipeline/wiki/Endpoints)
   * [Responses](https://github.com/olejorga/pipeline/wiki/Responses)
   * [Requests](https://github.com/olejorga/pipeline/wiki/Requests)
