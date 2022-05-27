@@ -24,9 +24,13 @@ Same as properties.
 #### Properties
 
 * `body` (string) - Response body content.
+  * Defaults to empty string.
 * `status` (int) - HTTP status code - visit [mdn](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status) for more info.
+  * Defaults to 200.
 * `content_type` (string) - Response body content type - visit [mdn](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Type) for more info.
-* `charset` (string) - Response body content character encoding - visit [mdn](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Type) for more info,
+  * Defaults to text/plain.
+* `charset` (string) - Response body content character encoding - visit [mdn](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Type) for more info.
+  * Defaults to utf-8.
 
 #### Methods
 
@@ -46,7 +50,9 @@ def index_view(req):
 #### Constructor arguments
 
 * `data` (dict or list) - The data to be serialized as JSON.
+  * Defaults to empty dictionary.
 * `status` (int) - HTTP status code - visit [mdn](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status) for more info.
+  * Defaults to 200.
 
 #### Properties
 
@@ -70,7 +76,9 @@ def index_view(req):
 #### Constructor arguments
 
 * `html` (string) - The data to be serialized as HTML.
+  * Defaults to empty string.
 * `status` (int) - HTTP status code - visit [mdn](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status) for more info.
+  * Defaults to 200.
 
 #### Properties
 
@@ -81,9 +89,20 @@ Same as base class.
 Same as base class.
 
 ### Template
+
 This is a special response. For more information, see the topic on [templating](Templates).
 
 ## Creating your own responses
+
+In order to create your own responses, your class must inheriate from the base class.
+
+```python
+class XMLResponse(Response):
+
+    def __init__(self, data: str = '', status: int = 200) -> None:
+        ...
+        super().__init__(data, status, 'application/xml')
+```
 
 Up next:
 [Requests [&#8618;]](Requests)
