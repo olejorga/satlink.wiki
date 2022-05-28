@@ -4,7 +4,7 @@
 
 ## Included response classes
 
-### Base class
+### The `Response` class
 
 ```python
 from pipeline import Response
@@ -42,7 +42,7 @@ Same as properties.
 
 The base class includes methods for creating redirects, setting cookies and removing cookies. These are covered in separate topics. See the pages on [redirects](Redirects) and [cookies](Cookies) for more information on how to use these methods.
 
-### JSON
+### The `JSONResponse` class
 
 ```python
 from pipeline import JSONResponse
@@ -66,13 +66,13 @@ def index_view(req):
 
 #### Properties
 
-Same as base class.
+Same as `Response` class.
 
 #### Methods
 
-Same as base class.
+Same as `Response` class.
 
-### HTML
+### The `HTMLResponse` class
 
 ```python
 from pipeline import JHTMLResponse
@@ -96,13 +96,13 @@ def index_view(req):
 
 #### Properties
 
-Same as base class.
+Same as `Response` class.
 
 #### Methods
 
-Same as base class.
+Same as `Response` class.
 
-### Template
+### The `TemplateResponse` class
 
 This is a special response. For more information, see the topic on [templating](Templates).
 
