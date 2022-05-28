@@ -28,7 +28,16 @@ None.
 
 ## Creating your own parsers
 
-...
+In order to create your own responses, your class must inheriate from the abstract base class and implement the `_deserialize` method. This method encapsulates the parsing logic, and whatever is returned from this method is the return value of the parser.
+
+```python
+class XMLParser(Parser):
+    # OVERRIDE
+    @classmethod
+    def _deserialize(cls, data: str) -> dict | list:
+        ...
+        return parsed_data
+```
 
 Up next:
 [Redirects [&#8618;]](Redirects)
