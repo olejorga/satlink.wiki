@@ -7,6 +7,8 @@
 ### JSON
 
 ```python
+from pipeline import JSONParser
+
 @app.post('/users')
 def create_user(req):
     user = JSONParser(req.body)
