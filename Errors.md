@@ -1,10 +1,10 @@
 # Errors
 
-> ...
+> Lastly, Pipeline provides an abstraction for returning standard error messages. As a bonus, this class can also be thrown as an exception.
 
 ## The `Error` class
 
-...
+The instantiated object is in nature a python exception. However, it includes a property `response`, which is a response object with dynamic body content. This content is automatically set to an error message, based on what status code is passed to the `Error` class constructor.
 
 ```python
 from pipeline import Error
