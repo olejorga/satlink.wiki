@@ -22,7 +22,7 @@ def create_payment(req):
 
 ## Changing the status code
 
-Since response objects can be customized after instantiation, you may change any part of the response after the fact. This could prove useful if need to change the status code to a different redirect code, of which there are many - visit [mdn](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status) for more information on these status codes.
+Since response objects can be customized after instantiation, you may change any part of the response after the fact. This could prove useful if need to change the status code (default is 301) to a different redirect code, of which there are many - visit [mdn](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status) for more information on these status codes.
 
 ```python
 from pipeline import Response
