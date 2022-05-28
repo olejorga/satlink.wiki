@@ -2,7 +2,7 @@
 
 > Futhermore, you may also return rendered HTML files to the end user. Pipeline does this is by returning a special `TemplateResponse` object from an endpoint.
 
-## The TemplateResponse class
+## The `TemplateResponse` class
 
 A template response follows the same API guidlines as other responses. However, it takes two special arguments in its constructor: a `path` to a HTML file and a `context` dictionary.
 
