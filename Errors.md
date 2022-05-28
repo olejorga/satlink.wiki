@@ -9,6 +9,7 @@
 ```python
 from pipeline import Error
 
+@app.get('/user/')
 
 ```
 
@@ -24,7 +25,7 @@ from pipeline import Error
 ### Properties
 
 * `response` (Response)
-  * ddd
+  * A response with the body set to the status code.
   * ddd
 
 ### Methods
