@@ -36,11 +36,11 @@ The `context` is a dictionary of variables that will be inserted into the templa
 
 #### Properties
 
-Same as base class.
+Same as [`Response`](Responses#the-response-class) class.
 
 #### Methods
 
-Same as base class.
+Same as [`Response`](Responses#the-response-class) class.
 
 Up next:
 [Errors [&#8618;]](Errors)
