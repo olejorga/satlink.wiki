@@ -22,5 +22,19 @@ def create_payment(req):
 
 ## Changing the status code
 
+Since response objects can be customized after instantiation, you may change any part of the response after the fact. This could prove useful if need to change the status code to a different redirect code, of which there are many - visit [mdn](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status) for more information on these status codes.
+
+```python
+from pipeline import Response
+
+@app.post('/pay')
+def create_payment(req):
+    ...
+    res = Response()
+    res.redirect('/reciept')
+    res.status = 307 # <-- Change to "Temporary Redirect" code.
+    return res
+```
+
 Up next:
 [Cookies [&#8618;]](Cookies)
