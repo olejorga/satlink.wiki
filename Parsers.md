@@ -4,7 +4,27 @@
 
 ## Included parser classes
 
-...
+### JSON
+
+```python
+@app.post('/users')
+def create_user(req):
+    user = JSONParser(req.body)
+    ...
+```
+
+#### Constructor arguments
+
+* `data` (string)
+  * Stringified JSON to be deserialized.
+
+#### Properties
+
+None.
+
+#### Methods
+
+None.
 
 ## Creating your own parsers
 
