@@ -5,7 +5,20 @@
 ## The redirect method
 
 ```python
+from pipeline import Response
+
+@app.post('/pay')
+def create_payment(req):
+    ...
+    res = Response()
+    res.redirect('/reciept')
+    return res
 ```
+
+### Arguments
+
+* `url` (string)
+  * The route of the endpoint.
 
 ## Changing the status code
 
