@@ -7,6 +7,8 @@
 ### Base class
 
 ```python
+from pipeline import Response
+
 @app.get('/')
 def index_view(req):
     return Response(
@@ -43,6 +45,8 @@ The base class includes methods for creating redirects, setting cookies and remo
 ### JSON
 
 ```python
+from pipeline import JSONResponse
+
 @app.get('/')
 def index_view(req):
     return JSONResponse(
@@ -71,6 +75,8 @@ Same as base class.
 ### HTML
 
 ```python
+from pipeline import JHTMLResponse
+
 @app.get('/')
 def index_view(req):
     return HTMLResponse(
@@ -105,6 +111,8 @@ This is a special response. For more information, see the topic on [templating](
 In order to create your own responses, your class must inheriate from the base class.
 
 ```python
+from pipeline import Response
+
 class XMLResponse(Response):
 
     def __init__(self, data: str = '', status: int = 200) -> None:
