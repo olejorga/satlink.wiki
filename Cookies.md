@@ -5,6 +5,14 @@
 ## The set-cookie method
 
 ```python
+from pipeline import Response
+
+@app.get('/product')
+def product_view(req):
+    ...
+    res = Response()
+    res.set_cookie('product', 'visited')
+    return res
 ```
 
 ### Arguments
@@ -19,6 +27,14 @@
 ## The remove-cookie method
 
 ```python
+from pipeline import Response
+
+@app.delete('/cookies')
+def delete_cookies(req):
+    ...
+    res = Response()
+    res.remove_cookie('product')
+    return res
 ```
 
 ### Arguments
