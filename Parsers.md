@@ -9,3 +9,6 @@
 ## Creating your own parsers
 
 ...
+
+Up next:
+[Redirects [&#8618;]](Redirects)
