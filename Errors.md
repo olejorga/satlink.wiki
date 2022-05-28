@@ -9,8 +9,26 @@
 ```python
 from pipeline import Error
 
-@app.get('/user/')
+@app.get('/account')
+def account_view(req):
+    if not logged_in:
+        return Error(401).response # <-- body will be "401 Unauthorized"
+    else:
+        return Response('My account')
+```
 
+Alternatively, you can raise the Error class as an exception, with a custom error message. This could be useful if you need to log errors.
+
+```python
+from pipeline import Error
+
+@app.get('/account')
+def account_view(req):
+    try:
+        raise Error(401, 'Account not permitted!')
+    except Error as err:
+        print(err)
+        return err.response # <-- body will be "401 Unauthorized"
 ```
 
 ### Constructor arguments
