@@ -21,7 +21,7 @@ The request class is a core component in the framework, and is therefor not supp
   * Dictonary based on query parameters.
   * Defaults to empty dictionary if no query was specified.
 * `cookies` (dict)
-  * Client-side cookies.
+  * Client-side cookies - read the topic on [cookies](Cookies) for more info.
   * Defaults to empty dictionary if no client-side cookies are set.
 
 ## Params
