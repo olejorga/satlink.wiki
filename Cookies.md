@@ -2,7 +2,7 @@
 
 > Pipeline also gives the user the ability to set or remove client-side cookies. This is done by methods included with all responses.
 
-## The set-cookie method
+## The set_cookie method
 
 ```python
 from pipeline import Response
@@ -24,7 +24,7 @@ def product_view(req):
   * The expiry date for the cookie.
   * Defaults to 42 days from present time - _because the answer to everthing is 42_.
 
-## The remove-cookie method
+## The remove_cookie method
 
 ```python
 from pipeline import Response
