@@ -108,7 +108,7 @@ This is a special response. For more information, see the topic on [templating](
 
 ## Creating your own responses
 
-In order to create your own responses, your class must inheriate from the base class.
+In order to create your own responses, your class must inheriate from the `Response` base class.
 
 ```python
 from pipeline import Response
