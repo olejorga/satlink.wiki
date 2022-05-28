@@ -31,6 +31,8 @@ You can have multiple endpoints with the same address, as long as they are reque
 The controller is a function that encapsulates all the logic in the endpoint. It is dependend on a endpoint decorator and is therefor always adjacent to the endpoint definition. The controller takes exactly **1** argument, a [request object](Requests), and always returns a [response object](Responses).
 
 ```python
+from pipeline import Response
+
 @app.get('/users')
 def read_users(req):
     return Response('Here are the users!')
@@ -39,6 +41,8 @@ def read_users(req):
 However, you may also detach a controller from its endpoint. This is useful in more messy and complex applications, where you may want to sepparate endpoint routes from controllers, in order to create different layers of concerns.
 
 ```python
+from pipeline import Response
+
 def read_users(req):
     return Response('Here are the users!')
 
