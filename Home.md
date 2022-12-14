@@ -4,7 +4,7 @@
 
 ## Quick start
 
-If you are just looking for a quick start guide, take a look at the [README](https://github.com/olejorga/pipeline) file. Here you'll find both installation instructions and a getting started tutorial.
+If you are just looking for a quick start guide, take a look at the [README](https://github.com/olejorga/satlink) file. Here you'll find both installation instructions and a getting started tutorial.
 
 ## Overview
 
