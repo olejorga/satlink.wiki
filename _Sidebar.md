@@ -1,5 +1,4 @@
 * [**Welcome**](Home)
-  * [Endpoints](Endpoints)
+  * [Endpoint](Endpoint)
   * [Downlink](Downlink)
   * [Uplink](Uplink)
-  * [Errors](Errors)

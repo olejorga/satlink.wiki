@@ -1,4 +1,4 @@
-# Endpoints
+# Endpoint
 
 > You can look at endpoints as the addresses (or routes) to the different pages of your website. Some endpoints can render visual pages, such as text or HTML code, and some may only return data, e.g. in the form of JSON. Endpoints have logic in them. Logic that gets executed when a certain address is requested by the end user. The logic of these endpoints are encapsulated in special functions called **_"handlers"_**.
 
@@ -31,24 +31,24 @@ You can have multiple endpoints with the same address, as long as they are reque
 @app.delete('/users')
 ```
 
-## Controllers
+## Handlers
 
-The controller is a function that encapsulates all the logic in the endpoint. It is dependent on a endpoint decorator and is therefor always adjacent to the endpoint definition. The controller takes exactly **2** arguments, a [uplink object](Uplink) and a [downlink object](Downlink), where the latter is supposed to be returned from the handler.
+The hanlder is a function that encapsulates all the logic of the endpoint. It is dependent on a endpoint decorator and is therefor always adjacent to the endpoint definition. The handler takes exactly **2** arguments, a [uplink object](Uplink) and a [downlink object](Downlink), where the latter is supposed to be returned from the handler.
 
 ```python
 
 @app.get('/users')
-def read_users(uplink, downlink):
+def users(uplink, downlink):
     return downlink.text('Here are the users!')
 ```
 
-However, you may also detach the handler from its endpoint. This is useful in more messy and complex applications, where you may want to sepparate endpoint routes from controllers, in order to create different layers of concerns.
+However, you may also detach the handler from its endpoint. This is useful in more messy and complex applications, where you may want to sepparate endpoint routes from handlers, in order to create different layers of concerns.
 
 ```python
-def read_users(uplink, downlink):
+def users(uplink, downlink):
     return downlink.text('Here are the users!')
 
-app.get('/users')(read_users)
+app.get('/users')(users)
 ```
 
 The framework contains an array of essential types of responses. To learn more about these, visit the topic on [downlink](Downlink).
