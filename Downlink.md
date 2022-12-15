@@ -1,124 +1,95 @@
 # Downlink
 
-> All controllers must return a reponse. Pipeline incorporates a series of essential responses for returning different datatypes. In Pipeline all responses are derived from a base response class. This class can be inherited from, in order to create new types of responses.
+> All handlers must return a reponse. Satlink calls these "downlinks", get it? Satlink incorporates a series of essential responses for returning different datatypes. In Satlink these responses are organized in methods on the `Downlink` class.
 
-## Included response classes
-
-### The `Response` class
+## Usage
 
 ```python
-from pipeline import Response
+from satlink import Satellite
 
 @app.get('/')
-def index_view(req):
-    return Response(
-        body = 'Hello World!'
-        status = 200
-        content_type = 'text/plain'
-        charset = 'utf-8'
-    )
+def index(uplink, downlink):
+  downlink.code(202)
+  downlink.text("Hello, World!")
+
+  return downlink
 ```
 
-#### Constructor arguments
+The API uses the builder pattern to allow users to tailor the downlink to their liking.
 
-Same as properties.
+## Methods
 
-#### Properties
+### `code(code: int)`
 
-* `body` (string)
-  * Response body content.
-  * Defaults to empty string.
-* `status` (int)
-  * HTTP status code - visit [mdn](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status) for more info.
-  * Defaults to 200.
-* `content_type` (string)
-  * Response body content type - visit [mdn](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Type) for more info.
-  * Defaults to text/plain.
-* `charset` (string)
-  * Response body content character encoding - visit [mdn](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Type) for more info.
-  * Defaults to utf-8.
+Sets the HTTP status code of the response. Takes the status code as its only argument, visit [mdn](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status) for more information.
 
-#### Methods
-
-The base class includes methods for creating redirects, setting cookies and removing cookies. These are covered in separate topics. See the pages on [redirects](Redirects) and [cookies](Cookies) for more information on how to use these methods.
-
-### The `JSONResponse` class
+The code is set to 200 ("Ok") by default.
 
 ```python
-from pipeline import JSONResponse
-
-@app.get('/')
-def index_view(req):
-    return JSONResponse(
-        data = {'message': 'Hello World!'}
-        status = 200
-    )
+👉 downlink.code(202)
 ```
 
-#### Constructor arguments
+### `content(type: str)`
 
-* `data` (dict or list)
-  * The data to be serialized as JSON.
-  * Defaults to empty dictionary.
-* `status` (int)
-  * HTTP status code - visit [mdn](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status) for more info.
-  * Defaults to 200.
-
-#### Properties
-
-Same as `Response` class.
-
-#### Methods
-
-Same as `Response` class.
-
-### The `HTMLResponse` class
+Sets the value of the HTTP content type header. Takes the type as its only argument, visit visit [mdn](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Type) for more information.
 
 ```python
-from pipeline import JHTMLResponse
-
-@app.get('/')
-def index_view(req):
-    return HTMLResponse(
-        html = '<h1>Hello World!</h1>'
-        status = 200
-    )
+👉 downlink.content("application/json")
 ```
 
-#### Constructor arguments
+### `header(name: str, value: str)`
 
-* `html` (string)
-  * The data to be serialized as HTML.
-  * Defaults to empty string.
-* `status` (int)
-  * HTTP status code - visit [mdn](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status) for more info.
-  * Defaults to 200.
-
-#### Properties
-
-Same as `Response` class.
-
-#### Methods
-
-Same as `Response` class.
-
-### The `TemplateResponse` class
-
-This is a special response. For more information, see the topic on [templating](Templates).
-
-## Creating your own responses
-
-In order to create your own responses, your class must inheriate from the `Response` base class.
+Lets you specify custom HTTP headers. The example below shows how you would set the content type without the previous method.
 
 ```python
-from pipeline import Response
+👉 downlink.header("Content-Type" "application/json")
+```
 
-class XMLResponse(Response):
+### `text(data: str)`
 
-    def __init__(self, data: str = '', status: int = 200) -> None:
-        ...
-        super().__init__(data, status, 'application/xml')
+Lets you set a body of type text. Under the hood it sets the content type to "text/plain", so that you don't have to.
+
+```python
+👉 downlink.text("Hello, World!")
+```
+
+### `json(data: dict | list)`
+
+Lets you set a body of type text. Under the hood it sets the content type to "application/json", so that you don't have to. 
+
+In addition, it takes a dictionary or a list of dictionaries and serializes it for you.
+
+```python
+👉 downlink.json({ "msg": "Hello, World!" })
+```
+
+### `redirect(url: str)`
+
+Satlink can also handle redirecting a user from one endpoint to another, or to any other site on the world wide web.
+
+Under the hood, the status code changes to 301 ("Redirect"), visit [mdn](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status) for more information.
+
+```python
+👉 downlink.redirect("/mars")
+```
+
+### `cookie(name: str, value: str, expires: datetime)`
+
+Need to unload some information client-side? No problem! Satlink gives users the ability to set client-side cookies.
+
+By default the expiration date is set to 42 days from present time, because the answer to everthing is 42, duh.
+
+```python
+👉 downlink.cookie("id", "1")
+```
+
+### `eat(name: str)`
+
+Satlink also gives users the ability to remove client-side cookies. All you need to know is the name of the cookie.
+
+```python
+👉 downlink.eat("id")
 ```
 
 Up next:
-[Requests [&#8618;]](Requests)
+[Uplink [&#8618;]](Uplink)

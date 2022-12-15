@@ -10,12 +10,8 @@ If you are just looking for a quick start guide, take a look at the [README](htt
 
 * [**Welcome**](Home)
   * [Endpoints](Endpoints)
-  * [Responses](Responses)
-  * [Requests](Requests)
-  * [Parsers](Parsers)
-  * [Redirects](Redirects)
-  * [Cookies](Cookies)
-  * [Templates](Templates)
+  * [Downlink](Downlink)
+  * [Uplink](Uplink)
   * [Errors](Errors)
 
 Get started with:
