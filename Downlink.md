@@ -1,4 +1,4 @@
-# Responses
+# Downlink
 
 > All controllers must return a reponse. Pipeline incorporates a series of essential responses for returning different datatypes. In Pipeline all responses are derived from a base response class. This class can be inherited from, in order to create new types of responses.
 
