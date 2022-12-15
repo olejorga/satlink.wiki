@@ -1,6 +1,6 @@
 * [**Welcome**](Home)
   * [Endpoints](Endpoints)
-  * [Responses](Responses)
+  * [Downlink](Downlink)
   * [Requests](Requests)
   * [Parsers](Parsers)
   * [Redirects](Redirects)
