@@ -7,35 +7,44 @@
 ```python
 from satlink import Satellite
 
-@app.get('/users/[uid]')
-def user(uplink, downlink):
-  uid = uplink.query.uid
-  ...
-  downlink.json(account)
+@app.datalink('/astronauts')
+def astronauts(uplink, downlink):
+  name = uplink.query['name'][0]
+  # ... gets astronaut from database by name
+  return downlink.json(astronaut)
 
-  return downlink
+# Visiting: http://localhost:3000/astronauts?name=Neil
+# Returns: {'name': 'Neil', 'age': 38}
 ```
 
 ## Properties
 
-### `query`
+### `query: Dict[str, List[str]]`
 
-The query is derived from the parameters in the url (?g=...) as well as any custom variables in the endpoint route. For instance, the example above shows have you can create a parameter called "uid", and get its value via the uplink object.
+The query is derived from the parameters in the url (?g=...).
 
 ```python
-# Visits /users?name=brian
-👉 name = downlink.query.name
+# Visiting: http://localhost:3000/astronauts?name=Neil
+# Makes: uplink.query['name'][0] equal to 'Neil'
+```
+
+### `method: Literal[GET, POST, PUT, PATCH or DELETE]`
+
+An endpoint can have different uses based on the request method. Satlink implements a the most common methods: `GET`, `POST`, `PUT`, `PATCH`, and `DELETE`.
+
+```python
+method = uplink.method # Equals GET, POST, PUT, PATCH or DELETE
 ```
 
 ### `body`
 
 The body of the incoming request, defaults to an empty string if no body was sent.
 
-As a convenience, incoming requests of type "application/json" are de-serialized automaticly into a dictionary or a list of dictionaries.
+As a convenience, incoming requests of type "application/json" are de-serialized automaticly into a dict or a list.
 
 ```python
-👉 user = downlink.query.body
+astronaut = uplink.body
 ```
 
 All the way through!
-[Back to start [&#8618;]](Home)
+[Back to start](Home)
