@@ -36,7 +36,7 @@ An endpoint can have different uses based on the request method. Satlink impleme
 method = uplink.method # Equals GET, POST, PUT, PATCH or DELETE
 ```
 
-### `body`
+### `body: str | Dict | List`
 
 The body of the incoming request, defaults to an empty string if no body was sent.
 
