@@ -5,7 +5,7 @@
 ## Usage
 
 ```python
-from satlink import Satellite
+from satlink import Satellite, Uplink, Downlink
 
 @app.datalink('/')
 def index(uplink: Uplink, downlink: Downlink):
