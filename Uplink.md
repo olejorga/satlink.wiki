@@ -5,10 +5,10 @@
 ## Usage
 
 ```python
-from satlink import Satellite
+from satlink import Satellite, Uplink, Downlink
 
 @app.datalink('/astronauts')
-def astronauts(uplink, downlink):
+def astronauts(uplink: Uplink, downlink: Downlink):
   name = uplink.query['name'][0]
   # ... gets astronaut from database by name
   return downlink.json(astronaut)
